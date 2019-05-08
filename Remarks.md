@@ -5,4 +5,4 @@ The idea is to see how long you can play the game and big you can make the snake
 
 It is made to work using the most common browsers on Linux distributions, Chromium and Firefox.
 
-It uses Canvas to draw those graphics in HTML on those webpages, and its code is also in JavaScript.
+It uses Canvas to draw those graphics in HTML on those webpages, and its code is also in JavaScript.![](https://i.imgur.com/Qu3Sfh6.png)
