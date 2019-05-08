@@ -1,4 +1,4 @@
 **Wiki**
 * [Home](https://github.com/csuf-cpsc-254-05sp19/SnakeProject/wiki)
 
-**How to Play This Game on your Machine**
+**How to Play This Game on Your Machine**
