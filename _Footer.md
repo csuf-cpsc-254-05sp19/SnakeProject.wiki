@@ -1,1 +1,1 @@
-![](file:///home/alexis/Pictures/snekgame.png)
+![](https://imgur.com/a/Wnxhy2Q)
