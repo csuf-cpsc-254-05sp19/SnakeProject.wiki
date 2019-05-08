@@ -6,3 +6,4 @@
 
 **About**
 * [Remarks](https://github.com/csuf-cpsc-254-05sp19/SnakeProject/wiki/Remarks)
+* [About the Partners](https://github.com/csuf-cpsc-254-05sp19/SnakeProject/wiki/About-the-Partners)
